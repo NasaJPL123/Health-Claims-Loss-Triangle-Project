@@ -3,7 +3,7 @@ import pandas as pd
 
 np.random.seed(42)  # makes random numbers reproducible
 
-n_claims = 3145
+n_claims = 3140
 
 # Accident month
 accident_month = np.random.choice(
